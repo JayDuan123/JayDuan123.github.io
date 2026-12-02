@@ -55,7 +55,9 @@ I am a junior student at the **University of Wisconsin-Madison**. I am working w
 <div class='paper-box-text' markdown="1">
 **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
 
-`Yixuan Duan`, Kexin Geng, Hanwen Xu, Wei Qiu
+`Yixuan Duan`, Kexin Geng, Hanwen Xu<sup>†</sup>, Wei Qiu<sup>†</sup>
+
+<small><sup>†</sup> Co-last authors.</small>
 
 Preprint, arXiv:2611.33836, 2026. [arXiv](https://arxiv.org/abs/2611.33836)
 
@@ -68,7 +70,9 @@ Preprint, arXiv:2611.33836, 2026. [arXiv](https://arxiv.org/abs/2611.33836)
 <div class='paper-box-text' markdown="1">
 **Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&amp;E and mIF**
 
-`Yixuan Duan`, Kexin Geng, Hanwen Xu, Wei Qiu
+`Yixuan Duan`, Kexin Geng, Hanwen Xu<sup>†</sup>, Wei Qiu<sup>†</sup>
+
+<small><sup>†</sup> Co-last authors.</small>
 
 Preprint, arXiv:2611.26794, 2026. [arXiv](https://arxiv.org/abs/2611.26794)
 
@@ -81,9 +85,9 @@ Preprint, arXiv:2611.26794, 2026. [arXiv](https://arxiv.org/abs/2611.26794)
 <div class='paper-box-text' markdown="1">
 **OpenTumorBoard: A Real-World Benchmark of Multidisciplinary Tumor Board Discussion Trajectories**
 
-Anqi Li<sup>*</sup>, Zhixuan Ge<sup>*</sup>, `Yixuan Duan`<sup>*</sup>, Jiarong Qian, Chi-Yu Chen, MingYu Lu, Huan-Yu Hsu, Yu Gu, Yue Guo, Sheng Wang, Wei Qiu, Hanwen Xu
+Anqi Li<sup>*</sup>, Zhixuan Ge<sup>*</sup>, `Yixuan Duan`<sup>*</sup>, Jiarong Qian, Chi-Yu Chen, MingYu Lu, Huan-Yu Hsu, Yu Gu, Yue Guo, Sheng Wang, Wei Qiu<sup>†</sup>, Hanwen Xu<sup>†</sup>
 
-<small><sup>*</sup>Equal contribution.</small>
+<small><sup>*</sup>Equal contribution. <sup>†</sup> Co-last authors.</small>
 
 Preprint, arXiv:2609.32810, 2026. [arXiv](https://arxiv.org/abs/2609.32810)
 
