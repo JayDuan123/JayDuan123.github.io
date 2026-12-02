@@ -67,7 +67,7 @@ Preprint, arXiv:2609.32810, 2026. [arXiv](https://arxiv.org/abs/2609.32810)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/cadence.png' alt="CADENCE pipeline" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/cadence.png?v=a1918366' alt="CADENCE pipeline" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **CADENCE: A Cardiac Atom Dictionary for Interpretable Neural Concept Extraction from ECG Foundation Models**
 
