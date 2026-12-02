@@ -51,6 +51,20 @@ I am a junior student at the **University of Wisconsin-Madison**. I am working w
 
 # 📖 Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/cadence.png?v=a1918366' alt="CADENCE pipeline" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**CADENCE: A Cardiac Atom Dictionary for Interpretable Neural Concept Extraction from ECG Foundation Models**
+
+`Yixuan Duan`, Arjun Naik, Sadeer Al-Kindi, Wei Qiu
+
+Accepted, KDD 2027 AI for Science Track. [[arXiv]](https://arxiv.org/abs/2607.25244)
+
+- Built a dictionary of interpretable "cardiac atoms" to decompose the internal representations of ECG foundation models.
+- Extracted human-understandable neural concepts from learned features and linked them to clinically meaningful cardiac patterns.
+- Enabled interpretable analysis and concept-level probing of ECG foundation model representations.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/lantern.png' alt="LANTERN framework for learning from missed lesions" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
@@ -94,20 +108,6 @@ Preprint, arXiv:2609.32810, 2026. [arXiv](https://arxiv.org/abs/2609.32810)
 - Built a real-world benchmark from multidisciplinary tumor board discussions with multimodal clinical observations and longitudinal patient histories.
 - Evaluated LLMs in specialist-turn response and full board-simulation settings for clinically grounded cancer decision-making.
 - Supported benchmark construction and analysis for model adaptation, clinical-equivalence scoring, and consensus-alignment evaluation.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/cadence.png?v=a1918366' alt="CADENCE pipeline" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-**CADENCE: A Cardiac Atom Dictionary for Interpretable Neural Concept Extraction from ECG Foundation Models**
-
-`Yixuan Duan`, Arjun Naik, Sadeer Al-Kindi, Wei Qiu
-
-Accepted, KDD 2027 AI for Science Track. [[arXiv]](https://arxiv.org/abs/2607.25244)
-
-- Built a dictionary of interpretable "cardiac atoms" to decompose the internal representations of ECG foundation models.
-- Extracted human-understandable neural concepts from learned features and linked them to clinically meaningful cardiac patterns.
-- Enabled interpretable analysis and concept-level probing of ECG foundation model representations.
 </div>
 </div>
 
