@@ -51,6 +51,32 @@ I am a junior student at the **University of Wisconsin-Madison**. I am working w
 
 # 📖 Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/lantern.png' alt="LANTERN framework for learning from missed lesions" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
+
+`Yixuan Duan`, Kexin Geng, Hanwen Xu, Wei Qiu
+
+Preprint, arXiv:2611.33836, 2026. [arXiv](https://arxiv.org/abs/2611.33836)
+
+- Introduced LANTERN, a framework that uses the causes of missed lesions to guide successive revisions to a multimodal model and its reading protocol.
+- Raised lesion sensitivity from 75% to 94% at one false positive per scan on BraTS-MET.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/hermes.png' alt="HERMES training and benchmarking overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+**Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&amp;E and mIF**
+
+`Yixuan Duan`, Kexin Geng, Hanwen Xu, Wei Qiu
+
+Preprint, arXiv:2611.26794, 2026. [arXiv](https://arxiv.org/abs/2611.26794)
+
+- Introduced HERMES, a model that uses paired H&amp;E and multiplex immunofluorescence images to quantify the tumor immune microenvironment.
+- Used cell-level measurements to verify intermediate reasoning steps and reached 84.5% average accuracy across four colorectal cancer tasks.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/opentumorboard-cover.png' alt="OpenTumorBoard benchmark overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **OpenTumorBoard: A Real-World Benchmark of Multidisciplinary Tumor Board Discussion Trajectories**
