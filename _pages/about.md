@@ -140,3 +140,15 @@ Plan to submit to ACL ARR. [[arXiv]](https://arxiv.org/abs/2607.27404)
 - Provided robust comparisons using patient- and design-level uncertainty, sparsity sensitivity, and an external MIMIC-IV-ECG replication.
 </div>
 </div>
+
+<span class='anchor' id='visitor-map'></span>
+
+# Visitors
+
+<img src="https://www.stats4u.net/c/2891345250-map_w.png?pal=slate&amp;bg=none&amp;zahlen=0" width="300" height="181" alt="World map showing which countries visitors come from" referrerpolicy="origin">
+
+<a href="https://www.stats4u.net/live/2891345250" rel="nofollow" aria-label="View visitor statistics">
+  <img src="https://www.stats4u.net/index.php?action=pic&amp;s4uid=2891345250&amp;s4ustyleid=950&amp;form=pill&amp;pal=slate&amp;rl=1" height="26" alt="Total visitors" referrerpolicy="origin">
+</a>
+
+<small>Visitor geography and counts are provided by Stats4U. <a href="https://www.stats4u.net/en/privacy" rel="nofollow">Privacy policy</a></small>
