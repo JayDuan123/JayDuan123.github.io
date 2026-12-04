@@ -168,17 +168,3 @@ Multi-omics Integration · scATAC-seq · DNA Methylation
 *Jun. 2025 - Aug. 2025*, Worked with Dr. Chao Wang
 <br>
 Glycan–Protein Binding · Molecular Modeling
-
-<span class='anchor' id='-skills'></span>
-
-# 💪 Skills
-
-- Linux, Python, R, Java, SQL
-- ECG and PPG analysis, RNA-seq, scRNA-seq, scATAC-seq, DNA methylation
-
-<span class='anchor' id='-award'></span>
-
-# 🏆 Awards
-
-- 2026 UW-Madison Dean's List
-- 2026 UW-Madison Undergraduate Summer Award
