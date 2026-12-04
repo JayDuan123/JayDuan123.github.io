@@ -107,3 +107,32 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.research-focus {
+    details {
+        padding: .65em 0;
+        border-bottom: 1px solid $border-color;
+    }
+
+    summary {
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    summary::marker,
+    details[open] summary {
+        color: $link-color-hover;
+    }
+
+    p {
+        margin: .45em 0 0 1.15em;
+    }
+
+    .research-focus-flow {
+        font-size: .9em;
+    }
+}
+
+.paper-box[id] {
+    scroll-margin-top: $scroll_offset;
+}

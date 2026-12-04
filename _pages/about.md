@@ -34,12 +34,28 @@ I am a junior student at the **University of Wisconsin-Madison**. I am working w
 - Relevant Coursework: Data Structures and Algorithms, Deep Learning, Artificial Intelligence, Big Data Systems, Human Computer Interaction, Advanced Natural Language Processing, Molecules to Life and Science
 <span class='anchor' id='-research'></span>
 
-# 🚀 Research Interests
+# 🚀 Research Focus
 
-- Biological Foundation Model
-- AI for Precision Health
-- Interpretable AI
-- Multi-omics Integration
+<div class="research-focus">
+  <details name="research-focus" open>
+    <summary>Interpret biomedical foundation models</summary>
+    <p class="research-focus-flow">ECG signals → Model activations → Clinical concepts</p>
+    <p>I extract features linked to clinically meaningful ECG patterns and measure how consistently different foundation models represent them.</p>
+    <p><a href="#pub-cadence">CADENCE</a> · <a href="#pub-ecg-interpbench">ECG-InterpBench</a></p>
+  </details>
+  <details name="research-focus">
+    <summary>Verify multimodal medical reasoning</summary>
+    <p class="research-focus-flow">Medical evidence → Reasoning steps → Verification</p>
+    <p>I check pathology reasoning against cell-level measurements and use documented detection failures to guide and test model revisions.</p>
+    <p><a href="#pub-hermes">HERMES</a> · <a href="#pub-lantern">LANTERN</a></p>
+  </details>
+  <details name="research-focus">
+    <summary>Evaluate AI in clinical workflows</summary>
+    <p class="research-focus-flow">Clinical cases → Multistep decisions → Assessment</p>
+    <p>I build benchmarks from real tumor board discussions and simulate rare-disease encounters to evaluate how models reason as evidence changes.</p>
+    <p><a href="#pub-opentumorboard">OpenTumorBoard</a></p>
+  </details>
+</div>
 
 <span class='anchor' id='-news'></span>
 
@@ -51,7 +67,7 @@ I am a junior student at the **University of Wisconsin-Madison**. I am working w
 
 # 📖 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/cadence.png?v=a1918366' alt="CADENCE pipeline" width="100%"></div></div>
+<div class='paper-box' id='pub-cadence'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/cadence.png?v=a1918366' alt="CADENCE pipeline" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **CADENCE: A Cardiac Atom Dictionary for Interpretable Neural Concept Extraction from ECG Foundation Models**
 
@@ -65,7 +81,7 @@ Accepted, KDD 2027 AI for Science Track. [[arXiv]](https://arxiv.org/abs/2607.25
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/lantern.png' alt="LANTERN framework for learning from missed lesions" width="100%"></div></div>
+<div class='paper-box' id='pub-lantern'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/lantern.png' alt="LANTERN framework for learning from missed lesions" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
 
@@ -80,7 +96,7 @@ Preprint, arXiv:2611.33836, 2026. [arXiv](https://arxiv.org/abs/2611.33836)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/hermes.png' alt="HERMES training and benchmarking overview" width="100%"></div></div>
+<div class='paper-box' id='pub-hermes'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/hermes.png' alt="HERMES training and benchmarking overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&amp;E and mIF**
 
@@ -95,7 +111,7 @@ Preprint, arXiv:2611.26794, 2026. [arXiv](https://arxiv.org/abs/2611.26794)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/opentumorboard-cover.png' alt="OpenTumorBoard benchmark overview" width="100%"></div></div>
+<div class='paper-box' id='pub-opentumorboard'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/opentumorboard-cover.png' alt="OpenTumorBoard benchmark overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **OpenTumorBoard: A Real-World Benchmark of Multidisciplinary Tumor Board Discussion Trajectories**
 
@@ -111,7 +127,7 @@ Preprint, arXiv:2609.32810, 2026. [arXiv](https://arxiv.org/abs/2609.32810)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/ecg-interpbench.png' alt="ECG-InterpBench overview" width="100%"></div></div>
+<div class='paper-box' id='pub-ecg-interpbench'><div class='paper-box-image'><div><div class="badge">2026</div><img src='/images/ecg-interpbench.png' alt="ECG-InterpBench overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **ECG-InterpBench: Benchmarking the Interpretability of ECG Foundation Models with Matched-Scale Sparse Autoencoders**
 
