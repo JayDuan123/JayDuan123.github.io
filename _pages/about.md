@@ -145,10 +145,36 @@ Plan to submit to ACL ARR. [[arXiv]](https://arxiv.org/abs/2607.27404)
 
 # Visitors
 
-<img src="https://www.stats4u.net/c/2891345250-map_w.png?pal=slate&amp;bg=none&amp;zahlen=0" width="300" height="181" alt="World map showing which countries visitors come from" referrerpolicy="origin">
+<div id="audience-statistics">
+  <p data-audience-snapshot>
+    <img src="/images/audience-map-2026-12-06.svg" width="300" height="181" alt="Snapshot of the world map showing visitor countries">
+    <br><strong>79 visitors</strong> <small>as of Dec 6, 2026</small>
+  </p>
+  <p data-audience-live hidden>
+    <img src="https://www.stats4u.net/c/2891345250-map_w.png?pal=slate&amp;bg=none&amp;zahlen=0" width="300" height="181" alt="World map showing which countries visitors come from" referrerpolicy="origin">
+    <br><img src="https://www.stats4u.net/index.php?action=pic&amp;s4uid=2891345250&amp;s4ustyleid=950&amp;form=pill&amp;pal=slate&amp;rl=1" height="26" alt="Total visitors" referrerpolicy="origin">
+  </p>
+  <p><small><a href="https://www.stats4u.net/live/2891345250" rel="nofollow">View live statistics</a> · <a href="https://www.stats4u.net/en/privacy" rel="nofollow">Stats4U privacy policy</a></small></p>
+</div>
+<script>
+  (() => {
+    const section = document.getElementById('audience-statistics');
+    const snapshot = section.querySelector('[data-audience-snapshot]');
+    const live = section.querySelector('[data-audience-live]');
+    const images = [...live.querySelectorAll('img')];
+    if (images.length !== 2) return;
 
-<a href="https://www.stats4u.net/live/2891345250" rel="nofollow" aria-label="View visitor statistics">
-  <img src="https://www.stats4u.net/index.php?action=pic&amp;s4uid=2891345250&amp;s4ustyleid=950&amp;form=pill&amp;pal=slate&amp;rl=1" height="26" alt="Total visitors" referrerpolicy="origin">
-</a>
+    const showLiveIfAvailable = () => {
+      if (images.some(image => !image.complete || !image.naturalWidth)) return;
+      live.hidden = false;
+      if (images.every(image => image.offsetWidth > 0 && getComputedStyle(image).visibility === 'visible')) {
+        snapshot.hidden = true;
+      } else {
+        live.hidden = true;
+      }
+    };
 
-<small>Visitor geography and counts are provided by Stats4U. <a href="https://www.stats4u.net/en/privacy" rel="nofollow">Privacy policy</a></small>
+    images.forEach(image => image.addEventListener('load', showLiveIfAvailable, { once: true }));
+    showLiveIfAvailable();
+  })();
+</script>
